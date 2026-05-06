@@ -12,10 +12,18 @@ func adder(num1 int, num2 int) int {
 }
 
 func main() {
-	x := 15
-	y := 20
+	// x := 15
+	// y := 20
 
-	adder(a, b)
-	adder(x, y)
-	adder(a, x)
+	// adder(a, b)
+	// adder(x, y)
+	// adder(a, x)
+
+	age := 18
+
+	if age >= 18 {
+		phone := "iPhone"
+		fmt.Println("You are adult")
+		fmt.Println("You can buy", phone, "now with", a, "dollars")
+	}
 }
