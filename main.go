@@ -38,12 +38,12 @@ func displayResult(name string, sum int) {
 	fmt.Printf("Hello %s, the sum of your numbers is %d\n", name, sum)
 }
 
-func main() {
-	welcomeMessage()
-	fmt.Println("Enter your Name -")
-	name := getUserName()
-	num1, num2 := getNumbers()
-	sum := add(num1, num2)
-	displayResult(name, sum)
+// func main() {
+// 	welcomeMessage()
+// 	fmt.Println("Enter your Name -")
+// 	name := getUserName()
+// 	num1, num2 := getNumbers()
+// 	sum := add(num1, num2)
+// 	displayResult(name, sum)
 
-}
+// }
