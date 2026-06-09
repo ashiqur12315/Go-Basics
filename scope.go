@@ -1,6 +1,9 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"go-bsics/shadowing"
+)
 
 var a int = 10
 var b int = 5
@@ -26,4 +29,6 @@ func main() {
 		fmt.Println("You are adult")
 		fmt.Println("You can buy", phone, "now with", a, "dollars")
 	}
+
+	shadowing.Shadowing()
 }
